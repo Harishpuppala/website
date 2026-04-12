@@ -1,61 +1,42 @@
+
 ---
 title: Teaching
-description: Courses taught and student mentoring.
+description: Courses taught and training programs delivered.
 keywords:
   - Teaching
   - Courses
-  - Mentoring
+  - Workshops
 ---
 
 # Teaching
 
-Dr. Doe teaches courses in computer science and data science at Example University.
+Dr. Harish Puppala teaches courses in geospatial technologies, remote sensing, and infrastructure systems at **SRM University‑AP**.
 
-## Self-Paced Online Courses
+## Courses at SRM University‑AP
 
-| Course | Title | Website |
-|--------|-------|---------|
-| CS 101 | Introduction to Programming | [Website](https://example.com/cs101) |
-| DS 201 | Data Science Fundamentals | [Website](https://example.com/ds201) |
+| Academic Year | Semester | Course | Credits |
+|---------------|----------|--------|--------|
+| 2025–2026 | Even | Construction Planning and Management | 3 |
+| 2025–2026 | Even | Introduction to Programming Language | 3 |
+| 2025–2026 | Odd | Emerging Technologies | 2 |
+| 2025–2026 | Odd | Remote Sensing and GIS | 3 |
+| 2025–2026 | Odd | Spatial Data Acquisition | 4 |
+| 2024–2025 | Even | Introduction to Drone Technology | 3 |
+| 2024–2025 | Odd | Emerging Technologies | 2 |
+| 2024–2025 | Odd | Remote Sensing and GIS | 3 |
+| 2024–2025 | Odd | Spatial Data Acquisition | 3 |
+| 2023–2024 | Even | Numerical Methods for Civil Engineering | 3 |
+| 2023–2024 | Odd | Emerging Technologies | 2 |
+| 2023–2024 | Odd | Environmental Impact Assessment | 3 |
+| 2023–2024 | Odd | Spatial Data Acquisition | 4 |
+| 2022–2023 | Even | Remote Sensing and GIS | 3 |
+| 2022–2023 | Even | Surveying Lab II | 1 |
 
----
+## Workshops and Training Programs
 
-## Courses at Example University
+### Workshop on QGIS
 
-| Course | Title | Semesters |
-|--------|-------|-----------|
-| CS 301 | Machine Learning | Fall 2023, Fall 2024, Fall 2025 |
-| CS 401 | Deep Learning | Spring 2024, Spring 2025 |
-| DS 501 | Advanced Data Science | Fall 2024 |
-
----
-
-## Courses at Previous University
-
-| Course | Title | Semesters |
-|--------|-------|-----------|
-| CS 110 | Programming Fundamentals | Fall 2020, Spring 2021 |
-| CS 210 | Data Structures | Fall 2021, Spring 2022 |
-
----
-
-## Mentoring
-
-### Current Students
-
-| Name | Program | Topic |
-|------|---------|-------|
-| Alice Smith | Ph.D. | Machine learning for scientific discovery |
-| Bob Johnson | M.S. | Cloud computing optimization |
-
-### Past Students
-
-:::{dropdown} Graduated
-:open:
-
-| Name | Program | Topic | Year |
-|------|---------|-------|------|
-| Carol Williams | M.S. | Natural language processing | 2025 |
-| David Brown | M.S. | Computer vision applications | 2024 |
-
-:::
+Role: Organiser and Lead Instructor  
+Associated Partner: Andhra Pradesh Space Applications Centre (APSAC)  
+Dates: 26–30 May 2025  
+Mode: Online

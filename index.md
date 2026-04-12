@@ -1,60 +1,136 @@
+---
+title: Jane Doe
+subtitle: Open-Source Software Engineer & Data Scientist
+description: Jane Doe, Assistant Professor at Example University, builds open-source tools for data science and machine learning.
+# thumbnail: images/profile-thumbnail.webp
+---
 
-# GEOSPADE Research Group
+::::{grid} 1 1 2 2
 
-## Harish Puppala, PhD (Principal Investigator)
-Geospatial Analytics and Decision Engineering (GEOSPADE Research Group)  
-SRM University‑AP, India  
+:::{grid-item}
+:columns: 12 12 4 4
 
-**Spatial analytics for Infrastructure Systems, Environmental Sustainability, and Climate Resilience**
+```{image} logo.png
+:alt: Jane Doe
+:width: 95%
+```
+
+:::
+
+:::{grid-item}
+:columns: 12 12 8 8
+
+**Software Engineer** | **Data Scientist**
+
+[Department of Computer Science](https://example.com/cs), Example University
+
+[123 Science Building](https://maps.google.com), Anytown, ST 12345
+
+[jane.doe@example.com](mailto:jane.doe@example.com) | [example.com](https://example.com)
+
+**Research Interests:** Data Science, Machine Learning, Open-Source Software Development, Cloud Computing
+
+[CV (PDF)](cv.pdf) |
+[Google Scholar](https://scholar.google.com) |
+[ORCID](https://orcid.org/0000-0000-0000-0000) |
+[LinkedIn](https://www.linkedin.com/in/username) |
+[GitHub](https://github.com/username) |
+[Twitter](https://twitter.com/username)
+
+:::
+::::
 
 ---
 
-## About GEOSPADE
+## Featured Projects
 
-The Geospatial Analytics and Decision Engineering (GEOSPADE) Research Group focuses on developing spatial intelligence solutions for infrastructure planning, environmental sustainability, and climate resilience. The group integrates remote sensing, GIS, unmanned aerial systems, and spatial analytics to support evidence‑based decision making.
+::::{grid} 2 2 4 4
 
----
+:::{card}
+:link: https://mystmd.org
+![mystmd](pages/images/myst.webp)
++++
+**MyST**
+:::
 
-## Featured Research
+:::{card}
+:link: https://jupyterbook.org
+![jupyter-book](pages/images/jupyter-book.webp)
++++
+**Jupyter Book**
+:::
 
-<div class="research-grid">
+:::{card}
+:link: https://jupyter.org
+![jupyter](pages/images/jupyter.webp)
++++
+**Jupyter**
+:::
 
-<a class="research-card" href="https://link.springer.com/article/10.1007/s43621-025-01250-5">
-Enhancing Access to Rainwater Harvesting in Regions with Saline Groundwater
-</a>
+:::{card}
+:link: https://python.org
+![python](pages/images/python.webp)
++++
+**Python**
+:::
 
-<a class="research-card" href="https://www.sciencedirect.com/science/article/abs/pii/S0960148124017622">
-Thermographic Inspections of Solar Photovoltaic Plants in India Using UAVs
-</a>
-
-<a class="research-card" href="https://www.sciencedirect.com/science/article/abs/pii/S0959652624034589">
-Framework for Strategic Deployment of Hybrid Offshore Solar and Wind Power Plants
-</a>
-
-<a class="research-card" href="https://www.sciencedirect.com/science/article/pii/S0160791X23001409">
-Barriers to the Adoption of UAVs for Precision Agriculture in India
-</a>
-
-<a class="research-card" href="https://www.sciencedirect.com/science/article/pii/S2215016123001553">
-Urban Scan: A Geospatial System to Assess Urban Landscapes
-</a>
-
-<a class="research-card" href="https://www.sciencedirect.com/science/article/abs/pii/S0360544222004972">
-Two‑Stage GIS‑MCDM Algorithm to Identify Regions for Wind Farms
-</a>
-
-<a class="research-card" href="https://www.sciencedirect.com/science/article/pii/S2666202722000921">
-Hybrid Multi‑Criteria Framework for Floatovoltaic Deployment
-</a>
-
-</div>
+::::
 
 ---
 
-## Research Focus Areas
+## Highlights
 
-- Infrastructure Systems
-- Geospatial Analytics
-- Remote Sensing and GIS
-- Multi‑Criteria Analysis and Decision Support Systems
-- Open‑Source Geospatial Tools
+::::{grid} 2 2 3 4
+
+:::{card} Publications 📚
+:link: pages/research
+10+ Refereed Publications
+:::
+
+:::{card} Software 💻
+:link: pages/software
+5+ Open-Source Projects
+:::
+
+:::{card} Teaching 🎓
+:link: pages/teaching
+5+ Courses Taught
+:::
+
+:::{card} Talks 🎤
+:link: pages/talks
+10+ Invited Talks
+:::
+
+:::{card} Awards 🏆
+:link: pages/awards
+5+ Awards & Honors
+:::
+
+:::{card} Community 🌍
+:link: pages/services
+Professional & institutional service
+:::
+
+:::{card} Blog ✍️
+:link: pages/blog
+Thoughts on research, software, and teaching
+:::
+
+:::{card} News 📰
+:link: pages/news
+Latest updates and milestones
+:::
+
+::::
+
+---
+
+## Recent News
+
+- **2026-04-01** - Launched personal website with MyST Markdown
+- **2026-03-15** - Published new paper on machine learning
+- **2026-02-01** - Released version 2.0 of open-source project
+- **2026-01-10** - Received Best Paper Award at Conference 2026
+
+[See all news →](pages/news)

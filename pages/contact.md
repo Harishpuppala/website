@@ -1,22 +1,31 @@
+
 ---
 title: Contact
-description: Contact information for collaboration, speaking invitations, or questions.
+description: Contact information for research collaborations.
 ---
 
 # Contact
 
-Feel free to reach out for collaboration, speaking invitations, or questions about open-source software.
+For research collaborations, academic enquiries, or invited talks please reach out.
 
-**Email:** [jane.doe@example.com](mailto:jane.doe@example.com)
+## Email
 
-**Phone:** +1-234-567-8901
+harishpuppala.ce@gmail.com  
+harish.p@srmap.edu.in
 
-**Office:** [123 Science Building](https://maps.google.com), Example University, Anytown, ST 12345
+## Office
 
-## Connect
+Dr. Harish Puppala  
+Principal Investigator — GEOSPADE Research Group  
+Department of Civil Engineering & Centre for Geospatial Technology  
+SRM University‑AP, India  
 
-[LinkedIn](https://www.linkedin.com/in/username) |
-[Twitter](https://twitter.com/username) |
-[GitHub](https://github.com/username) |
-[Google Scholar](https://scholar.google.com) |
-[ORCID](https://orcid.org/0000-0000-0000-0000)
+Office: JC Bose Building – Room 305
+
+## Academic Profiles
+
+Google Scholar: https://scholar.google.com/citations?user=uzBudKQAAAAJ
+
+ORCID: https://orcid.org/0000-0001-5112-2890
+
+LinkedIn: https://www.linkedin.com/in/harishpuppala/

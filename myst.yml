@@ -1,0 +1,54 @@
+
+version: 1
+project:
+  title: GEOSPADE Research Group
+  description: Geospatial Analytics and Decision Engineering Research Group led by Dr. Harish Puppala at SRM University‑AP, India.
+  copyright: '2026'
+  keywords:
+    - Geospatial Analytics
+    - Remote Sensing
+    - GIS
+    - Infrastructure Systems
+    - Climate Resilience
+  exclude:
+    - _build
+    - Thumbs.db
+    - .DS_Store
+    - '**.ipynb_checkpoints'
+    - cv.typ
+    - cv.pdf
+    - generate_cv.py
+    - generate_rss.py
+    - inject_comments.py
+    - rss.xml
+    - atom.xml
+    - fonts/**
+    - CONDUCT.md
+    - CONTRIBUTING.md
+    - README.md
+
+  toc:
+    - file: index.md
+    - file: pages/about.md
+    - file: pages/research.md
+    - file: pages/teaching.md
+    - file: pages/talks.md
+    - file: pages/awards.md
+    - file: pages/services.md
+    - file: pages/news.md
+    - file: pages/contact.md
+
+site:
+  options:
+    logo: logo.png
+    logo_dark: logo.png
+    favicon: fav.ico
+    style: custom.css
+    folders: true
+  template: book-theme
+  parts:
+    primary_sidebar_footer: ''
+    footer: |
+      [Google Scholar](https://scholar.google.com/citations?user=uzBudKQAAAAJ) |
+      [ORCID](https://orcid.org/0000-0001-5112-2890) |
+      [LinkedIn](https://www.linkedin.com/in/harishpuppala/)
